@@ -1,0 +1,52 @@
+
+body {
+    font-size: 1.5rem;
+    font-family: monospace;
+    color:hsl(200, 23%, 73%);
+    background-color: hsl(199, 33%, 15%);
+    margin-left: 19em;
+    margin-top: 12em;
+}
+
+.outcome {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 0.5rem;
+}
+
+.outcome span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    width: 2.5rem;
+    aspect-ratio: 1 / 1;
+    padding: 0.5em;
+    background-color: hsl(200, 35%, 19%);
+    border-radius: 0.25em;
+    box-shadow: 0 0.2em 0 0 hsl(208, 7%, 0.5%);
+}
+
+.outcome span.true {
+    background-color: hsl(133, 85%, 45%);
+    color: hsl(199, 33%, 15%);
+}
+
+input[type="number"] {
+    width: 37rem;
+    color: white;
+    font: inherit;
+    padding: 0.5em 0.8em;
+    background-color: hsl(199, 33%, 15%);
+    border: 1px solid  hsl(200, 16%, 89%);
+    border-radius: 0 0.2em 0 0 hsl(208, 7%, 0.5%);
+    transform: translateY(-0.8em);
+}
+
+input[type="number"]:focus {
+    box-shadow: none;
+    transform: translateY(-0.5em);
+    outline: 1px solid transparent;
+    border-color: hsl(178, 60%, 48%);
+}
+
